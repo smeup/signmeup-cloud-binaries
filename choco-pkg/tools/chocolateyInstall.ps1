@@ -22,8 +22,8 @@ if (Get-Service -Name $serviceName -ErrorAction SilentlyContinue) {
 }
 
 $packageName = 'signmeup-cloud-server'
-$url = "https://github.com/smeup/signmeup-cloud-binaries/releases/download/v1.8.0/SignMeUp.Cloud.Server_v1.8.0.zip"
-$checksum = 'F5A8E4668EB7647DD54086F964479063AA812F05EBB40437DD090747C8B621CF'
+$url = "https://github.com/smeup/signmeup-cloud-binaries/releases/download/v1.9.0/SignMeUp.Cloud.Server_v1.9.0.zip"
+$checksum = 'B7465D0B2CA0285DB1B0833FC97CC43A4434CFF24EB06087A8A59809C6DD7467'
 
 Install-ChocolateyZipPackage -PackageName $packageName `
   -Url $url `
